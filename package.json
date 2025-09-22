@@ -1,0 +1,14 @@
+{
+  "name": "lichess-test",
+  "version": "1.0.0",
+  "description": "Simple Lichess web application using JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server"
+  },
+  "author": "Kartik Aggarwal",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.0"
+  }
+}

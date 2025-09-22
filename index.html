@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lichess Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="container">
+    <h1>♟️ Lichess Web App</h1>
+
+    <div class="section">
+      <h2>User Profile</h2>
+      <input type="text" id="username" placeholder="Enter Lichess Username">
+      <button onclick="getProfile()">Fetch Profile</button>
+      <div id="profile"></div>
+    </div>
+
+    <div class="section">
+      <h2>Leaderboard (Top 10 Blitz)</h2>
+      <button onclick="getLeaderboard()">Load Leaderboard</button>
+      <div id="leaderboard"></div>
+    </div>
+
+    <div class="section">
+      <h2>Upcoming Tournaments</h2>
+      <button onclick="getTournaments()">Load Tournaments</button>
+      <div id="tournaments"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
